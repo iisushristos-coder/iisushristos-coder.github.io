@@ -1,29 +1,48 @@
 body {
-    background-color: grey;
-}
-
-body {
+  background-color: grey;
   font-family: system-ui, sans-serif;
-  display: flex;
-  justify-content: center;
+  /* Контейнеры идут друг за другом (блочные элементы), центрируем по горизонтали */
+  display: block;
   padding: 40px 16px;
   margin: 0;
 }
-.container { width: 100%; max-width: 480px; }
-h1 { text-align: center; font-size: 22px; color: #222; }
-a.card {
+
+/* 1. Ширина контейнера — 85% от ширины страницы, 2. контейнеры идут друг за другом */
+.container {
+  width: 85%;
+  max-width: none;
+  margin: 0 auto 24px auto; /* центрирование + отступ между контейнерами */
   display: block;
+}
+
+h1 { text-align: center; font-size: 22px; color: #222; }
+
+/* 3. Кнопка во втором container стилизована так же, как <a class="card"> в первом */
+a.card,
+button.card,
+buttom.card {
+  display: block;
+  width: 100%;
   background: #fff;
   color: #1a73e8;
   text-decoration: none;
+  text-align: left;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
   padding: 16px 20px;
   margin: 12px 0;
   border-radius: 12px;
   box-shadow: 0 1px 4px rgba(0,0,0,.08);
   font-weight: 500;
+  font-size: 16px;
   transition: transform .15s, box-shadow .15s;
+  box-sizing: border-box;
 }
-a.card:hover {
+
+a.card:hover,
+button.card:hover,
+buttom.card:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0,0,0,.12);
 }
