@@ -19,8 +19,7 @@ h1 { text-align: center; font-size: 22px; color: #222; }
 
 /* 3. Кнопка во втором container стилизована так же, как <a class="card"> в первом */
 a.card,
-button.card,
-buttom.card {
+button.card {
   display: block;
   width: 100%;
   background: #fff;
