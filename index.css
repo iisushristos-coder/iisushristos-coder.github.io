@@ -1,10 +1,12 @@
 body {
+  align-content: center;
   background-color: white;
   font-family: system-ui, sans-serif;
   /* Контейнеры идут друг за другом (блочные элементы), центрируем по горизонтали */
   display: block;
   padding: 40px 16px;
   margin: 0;
+  
 }
 
 /* 1. Ширина контейнера — 85% от ширины страницы, 2. контейнеры идут друг за другом */
@@ -12,20 +14,23 @@ body {
   width: 85%;
   max-width: none;
   margin: 0 auto 24px auto; /* центрирование + отступ между контейнерами */
-  display: block;
+  display: flex;
+  flex-direction:column;
+  align-items:center;
 }
 
-h1 { text-align: center; font-size: 22px; color: #222; }
+h1 {text-align: center;font-size: 22px;color: #222;}
 
 /* 3. Кнопка во втором container стилизована так же, как <a class="card"> в первом */
 a.card,
 button.card {
+  align-items: center;
   display: block;
-  width: 20%;
-  background: grey;
+  width: 25%;
+  background: #d2d2d2;
   color: #1a73e8;
   text-decoration: none;
-  text-align: left;
+  text-align: center;
   border: none;
   cursor: pointer;
   font-family: inherit;
